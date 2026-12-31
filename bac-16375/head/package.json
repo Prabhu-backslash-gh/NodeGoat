@@ -1,0 +1,6 @@
+{
+  "name": "bac-16375-head",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": { "ejs": "2.7.4" }
+}
